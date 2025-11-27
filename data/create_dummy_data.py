@@ -47,9 +47,7 @@ def generate_desk_sensor_data(num_days=7, adjustments_per_day=8):
             # Log start of movement
             events.append({
                 "timestamp": adjustment_time.isoformat(),
-                "event_type": "movement_started",
-                "distance_cm": round(current_height + random.gauss(0, SENSOR_NOISE), 2),
-                "status": "moving"
+                "distance_cm": round(current_height + random.gauss(0, SENSOR_NOISE), 2)
             })
 
             # Simulate movement (takes 3-8 seconds)
@@ -63,19 +61,14 @@ def generate_desk_sensor_data(num_days=7, adjustments_per_day=8):
 
                 events.append({
                     "timestamp": step_time.isoformat(),
-                    "event_type": "measurement",
-                    "distance_cm": round(intermediate_height + random.gauss(0, SENSOR_NOISE), 2),
-                    "status": "moving"
+                    "distance_cm": round(intermediate_height + random.gauss(0, SENSOR_NOISE), 2)
                 })
 
             # Log end of movement
             final_time = adjustment_time + timedelta(seconds=movement_duration)
             events.append({
                 "timestamp": final_time.isoformat(),
-                "event_type": "movement_completed",
-                "distance_cm": round(target_height + random.gauss(0, SENSOR_NOISE), 2),
-                "status": "stable",
-                "position": "standing" if target_height > 90 else "sitting"
+                "distance_cm": round(target_height + random.gauss(0, SENSOR_NOISE), 2)
             })
 
             current_height = target_height
@@ -98,11 +91,6 @@ if __name__ == "__main__":
         print(json.dumps(event, indent=2))
 
     # Summary statistics
-    movements = [e for e in sensor_data if e["event_type"] == "movement_completed"]
-    sitting_to_standing = sum(1 for e in movements if e["position"] == "standing")
-    standing_to_sitting = sum(1 for e in movements if e["position"] == "sitting")
-
     print(f"\n--- Summary ---")
-    print(f"Total adjustments: {len(movements)}")
-    print(f"Sit → Stand: {sitting_to_standing}")
-    print(f"Stand → Sit: {standing_to_sitting}")
+    print(f"Total measurements: {len(sensor_data)}")
+    print(f"Time span: {sensor_data[0]['timestamp']} to {sensor_data[-1]['timestamp']}")

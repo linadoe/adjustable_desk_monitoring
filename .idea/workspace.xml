@@ -4,16 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="cc792a23-44f6-45df-a76d-dd10b3929da0" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/adjustable_desk_monitoring.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.agent.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.edit.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/create_dummy_data.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/simple_counter.py" afterDir="false" />
+    <list default="true" id="cc792a23-44f6-45df-a76d-dd10b3929da0" name="Changes" comment="Add initial project configuration and dummy data generation script">
+      <change afterPath="$PROJECT_DIR$/monitoring/simple_counter.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/create_dummy_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/data/create_dummy_data.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/simple_counter.py" beforeDir="false" afterPath="$PROJECT_DIR$/data/transform_input_data.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,15 +33,20 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.create_dummy_data.executor&quot;: &quot;Debug&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.create_dummy_data.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\ldoering\CODE\adjustable_desk_monitoring\monitoring" />
+    </key>
+  </component>
   <component name="RunManager">
     <configuration name="create_dummy_data" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="adjustable_desk_monitoring" />
@@ -91,6 +91,19 @@
       <option name="presentableId" value="Default" />
       <updated>1764083683170</updated>
     </task>
+    <task id="LOCAL-00001" summary="Add initial project configuration and dummy data generation script">
+      <option name="closed" value="true" />
+      <created>1764240905114</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1764240905114</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Add initial project configuration and dummy data generation script" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add initial project configuration and dummy data generation script" />
   </component>
 </project>
